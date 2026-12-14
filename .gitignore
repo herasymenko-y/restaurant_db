@@ -1,0 +1,14 @@
+# Секрети та налаштування підключення до БД
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Редактори та ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
