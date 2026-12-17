@@ -1,0 +1,3 @@
+psycopg[binary]
+python-dotenv
+SQLAlchemy>=2.0
