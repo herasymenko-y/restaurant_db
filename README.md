@@ -9,7 +9,7 @@
 - **`Table`** (`table_id`, `number`, `num_of_seats`, `section`) — столики ресторану.
 - **`Client_Table`** (`Client_client_id`, `Table_table_id`, `date`) — бронювання столиків клієнтами (зв'язок `M:N` між `Client` і `Table` зі складеним первинним ключем).
 
-Усі зовнішні ключі мають правило `ON DELETE NO ACTION`.
+Усі зовнішні ключі мають правила `ON UPDATE NO ACTION` та `ON DELETE NO ACTION`.
 
 ## Структура проєкту (MVC)
 
